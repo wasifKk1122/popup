@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Numberfit Competition Pop-up</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6fb;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Popup */
+.popup {
+  max-width: 900px;
+  width: 100%;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  color: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+/* Decorative circles */
+.popup::before,
+.popup::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+}
+
+.popup::before {
+  width: 200px;
+  height: 200px;
+  top: -60px;
+  right: -60px;
+}
+
+.popup::after {
+  width: 150px;
+  height: 150px;
+  bottom: -40px;
+  left: -40px;
+}
+
+h1 {
+  font-size: clamp(24px, 5vw, 40px);
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: clamp(16px, 3.5vw, 22px);
+  font-weight: 400;
+  margin-top: 0;
+}
+
+.reward-section {
+  margin: 20px 0;
+  background: rgba(255,255,255,0.12);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.rewards {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  font-size: clamp(14px, 3vw, 18px);
+}
+
+.rewards li::before {
+  content: "🎁 ";
+}
+
+.cta-text {
+  font-size: clamp(15px, 3.5vw, 20px);
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  font-size: clamp(16px, 3.5vw, 20px);
+  font-weight: bold;
+  color: #4f46e5;
+  background: white;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 26px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+  <div class="popup">
+    <div class="close">&times;</div>
+
+    <h1>🔎 Numberfit Scavenger Hunt – Amersham</h1>
+    <h2>Have you found all <strong>10 answers</strong> in the shop windows?</h2>
+
+    <p class="cta-text">
+      Take part and earn <strong>free digital resources</strong>!
+    </p>
+
+    <div class="reward-section">
+      <h3>🎉 Get all 10 correct and you could win:</h3>
+      <ul class="rewards">
+        <li>£50 Pizza Voucher</li>
+        <li>£20 Music Shop Coupons</li>
+        <li>£25 Stationery Voucher</li>
+        <li>£50 Book Tokens</li>
+      </ul>
+    </div>
+
+    <a href="#" class="cta-btn">Enter Your Answers</a>
+  </div>
+</div>
+
+</body>
+</html>
